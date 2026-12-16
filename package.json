@@ -1,0 +1,9 @@
+{
+  "name": "fengyu-bainian",
+  "version": "1.0.0",
+  "private": true,
+  "description": "风雨百年 · 近代中国走势 — 1840—1949 年度 K 线 作品展映页",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

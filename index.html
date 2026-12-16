@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>风雨百年 · 近代中国走势｜1840—1949 年度 K 线</title>
+<meta name="description" content="1840—1949，一百一十年国运起伏，用 110 根年度 K 线走完。一条曲线，一百一十年：从鸦片战争到开国大典，配 17 幅木刻风插画与卡点音效的影像作品。">
+<meta name="theme-color" content="#070c16">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23070c16'/%3E%3Crect x='17' y='24' width='10' height='22' fill='%23ef4b4b'/%3E%3Crect x='21' y='13' width='2' height='11' fill='%23ef4b4b'/%3E%3Crect x='21' y='46' width='2' height='8' fill='%23ef4b4b'/%3E%3Crect x='38' y='28' width='10' height='13' fill='%232fbfa0'/%3E%3Crect x='42' y='18' width='2' height='10' fill='%232fbfa0'/%3E%3Crect x='42' y='41' width='2' height='10' fill='%232fbfa0'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/fy-serif.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a class="brand" href="#top" aria-label="风雨百年 · 回到顶部">
+      <span class="brand-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span class="brand-name">风雨百年</span>
+      <span class="brand-sub">近代中国走势</span>
+    </a>
+    <nav class="nav-links" aria-label="页面导航">
+      <a href="#film">影片</a>
+      <a href="#plates">长卷</a>
+      <a href="#notes">手记</a>
+    </nav>
+    <button class="nav-cta" type="button" data-play>观看影片</button>
+  </div>
+</header>
+
+<main>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="hero-veil" aria-hidden="true"></div>
+  <div class="hero-inner wrap">
+    <p class="hero-eyebrow reveal"><span class="vbar"></span>1840 — 1949 · 中华民族近代史 · 年度 K 线</p>
+    <h1 class="hero-title reveal">
+      <span class="t1">风雨百年</span>
+      <span class="t2">近代中国走势</span>
+    </h1>
+    <p class="hero-tag reveal">一条曲线，一百一十年。</p>
+    <p class="hero-lead reveal">以 1840 年为基准 1000 点，把 110 个历史节点画成 110 根年度 K 线——红涨绿跌，开盘收盘，上下影线。从鸦片战争到开国大典，看一条曲线如何一路探底，又在 1949 年翻倍收官。</p>
+    <div class="hero-actions reveal">
+      <button class="btn btn-gold" type="button" data-play>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5-13-7.5z"/></svg>
+        观看影片
+      </button>
+      <a class="btn btn-ghost" href="#plates">翻阅木刻长卷</a>
+    </div>
+    <dl class="hero-stats reveal">
+      <div><dt>110</dt><dd>根年 K 线<br><span>110 个历史节点</span></dd></div>
+      <div><dt>02:31</dt><dd>全片时长<br><span>音效版</span></dd></div>
+      <div><dt>17</dt><dd>幅木刻风插画<br><span>关键节点定格</span></dd></div>
+      <div><dt>2</dt><dd>种画幅<br><span>横屏 16:9 · 竖屏 9:16</span></dd></div>
+    </dl>
+  </div>
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track" id="ticker-track"></div>
+  </div>
+</section>
+
+<!-- ============ 01 FILM ============ -->
+<section class="sec film" id="film">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker"><span class="no">01</span><span class="kbar"></span>影片</p>
+      <h2>一百一十年，一条曲线</h2>
+      <p class="sec-sub">全片 2 分 31 秒，110 个年份依次落子：一年一根 K 线，一个节点一段注解。配木刻风插画与卡点音效——建议佩戴耳机、开启声音；横屏与竖屏两种画幅，随你所在的地方切换。</p>
+    </div>
+
+    <div class="player-block reveal">
+      <div class="player-toolbar">
+        <div class="seg" role="tablist" aria-label="选择画幅">
+          <button class="seg-btn is-active" type="button" role="tab" aria-selected="true" data-orient="landscape">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="6" width="19" height="12" rx="1.5"/></svg>横屏 <em>16:9</em>
+          </button>
+          <button class="seg-btn" type="button" role="tab" aria-selected="false" data-orient="portrait">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="1.5"/></svg>竖屏 <em>9:16</em>
+          </button>
+        </div>
+        <p class="player-meta"><span class="dot"></span>音效版 · 建议开启声音</p>
+      </div>
+
+      <div class="stage" id="stage" data-orient="landscape">
+        <i class="tick tl" aria-hidden="true"></i><i class="tick tr" aria-hidden="true"></i>
+        <i class="tick bl" aria-hidden="true"></i><i class="tick br" aria-hidden="true"></i>
+        <video id="film-video" playsinline preload="none" controlslist="nodownload" poster="media/poster-landscape.jpg" aria-label="风雨百年：近代中国走势 影片">
+          <source src="media/fengyu-landscape.mp4" type="video/mp4">
+          你的浏览器不支持 HTML5 视频，请更换浏览器观看。
+        </video>
+        <button class="play-veil" id="play-veil" type="button" aria-label="播放影片">
+          <span class="play-ring"><span class="play-disc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7L8 5z"/></svg></span></span>
+          <span class="play-text" id="play-text">点击播放 · 02:31</span>
+        </button>
+      </div>
+
+      <ul class="film-specs">
+        <li><span>片名</span><b>风雨百年：近代中国走势</b></li>
+        <li><span>年份</span><b>1840 — 1949</b></li>
+        <li><span>节点</span><b>110 个历史事件</b></li>
+        <li><span>音轨</span><b>立体声 · 音效版</b></li>
+      </ul>
+    </div>
+
+    <div class="marks reveal">
+      <p class="marks-title"><span class="vbar"></span>片中的四个刻度</p>
+      <div class="marks-grid">
+        <div class="mark">
+          <span class="mark-year">1840</span>
+          <strong class="mark-val">1,000.00</strong>
+          <span class="mark-lab">发行价 · 以 1840 年为基准</span>
+        </div>
+        <div class="mark">
+          <span class="mark-year">1881</span>
+          <strong class="mark-val">705.7</strong>
+          <span class="mark-lab">自强 · 洋务运动</span>
+        </div>
+        <div class="mark">
+          <span class="mark-year">1940</span>
+          <strong class="mark-val">196.0</strong>
+          <span class="mark-lab">存亡 · 全民族抗战</span>
+        </div>
+        <div class="mark is-up">
+          <span class="mark-year">1949</span>
+          <strong class="mark-val">520.0<small>+179.57%</small></strong>
+          <span class="mark-lab">转折 · 开国大典 · 翻倍收官</span>
+        </div>
+      </div>
+      <p class="marks-note">片中指数为叙事化演绎，非真实统计数据，请勿作为经济或投资数据引用。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 02 PLATES ============ -->
+<section class="sec plates" id="plates">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker"><span class="no">02</span><span class="kbar"></span>木刻长卷</p>
+      <h2>十七幅木刻，定格十七个节点</h2>
+      <p class="sec-sub">影片里的关键节点，各有一幅木刻风插画。像展开一卷胶片一样左右翻阅，点开画幅，可看大图与注解。</p>
+    </div>
+  </div>
+
+  <div class="wrap reel-bar reveal">
+    <span class="reel-hint">拖动翻阅 · 点击画幅看大图</span>
+    <div class="reel-btns">
+      <button id="reel-prev" type="button" aria-label="上一幅"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4l-8 8 8 8"/></svg></button>
+      <button id="reel-next" type="button" aria-label="下一幅"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4l8 8-8 8"/></svg></button>
+    </div>
+  </div>
+
+  <div class="reel" id="reel" tabindex="0" aria-label="木刻长卷，可左右滚动">
+    <div class="reel-track" id="reel-track"></div>
+  </div>
+
+  <div class="wrap">
+    <div class="reel-progress reveal"><span id="reel-bar"></span></div>
+  </div>
+</section>
+
+<!-- ============ 03 NOTES ============ -->
+<section class="sec notes" id="notes">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker"><span class="no">03</span><span class="kbar"></span>创作手记</p>
+      <h2>把历史，画成一条 K 线</h2>
+      <p class="sec-sub nda">如果一百一十年是一支股票，它的走势会是什么样？《风雨百年》用股市的语言重述近代史：先给出一个基准，再让每一年开盘、收盘、冲高、回落。数字是虚构的，但每一根 K 线背后，都是真实发生过的年份。</p>
+    </div>
+
+    <div class="craft">
+      <article class="craft-card reveal">
+        <span class="craft-no">Ⅰ</span>
+        <h3>叙事<em>用行情语言重述历史</em></h3>
+        <svg class="craft-art candle-art" viewBox="0 0 220 96" aria-hidden="true" aria-label="示意图">
+          <line x1="8" y1="76" x2="212" y2="76" stroke="currentColor" stroke-opacity=".18"/>
+          <line x1="34" y1="30" x2="34" y2="86" stroke="#ef4b4b" stroke-width="2"/><rect x="24" y="44" width="20" height="30" fill="#ef4b4b"/>
+          <line x1="76" y1="16" x2="76" y2="58" stroke="#2fbfa0" stroke-width="2"/><rect x="66" y="24" width="20" height="24" fill="#2fbfa0"/>
+          <line x1="118" y1="38" x2="118" y2="88" stroke="#ef4b4b" stroke-width="2"/><rect x="108" y="52" width="20" height="24" fill="#ef4b4b"/>
+          <line x1="160" y1="10" x2="160" y2="72" stroke="#ef4b4b" stroke-width="2"/><rect x="150" y="26" width="20" height="38" fill="#ef4b4b"/>
+          <line x1="198" y1="6" x2="198" y2="50" stroke="#e6b45c" stroke-width="2"/><rect x="188" y="14" width="20" height="30" fill="#e6b45c"/>
+        </svg>
+        <p>1840 年，指数以 1000 点开出「发行价」；此后每一年是一根 K 线——红涨绿跌，实体是那一年的起落，上下影线是那年的高与低。110 根年 K 线排开，就是一部能被「读图」的近代史。</p>
+      </article>
+      <article class="craft-card reveal">
+        <span class="craft-no">Ⅱ</span>
+        <h3>画面<em>木刻风插画 × 暗夜行情牌</em></h3>
+        <svg class="craft-art" viewBox="0 0 220 96" aria-hidden="true">
+          <rect x="8" y="10" width="204" height="76" rx="3" fill="none" stroke="currentColor" stroke-opacity=".28"/>
+          <path d="M8 22h204M8 34h204M8 46h204M8 58h204M8 70h204" stroke="currentColor" stroke-opacity=".1"/>
+          <path d="M22 70 L58 58 L86 64 L118 40 L146 50 L170 28 L198 20" fill="none" stroke="#e6b45c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="58" cy="58" r="2.6" fill="#e6b45c"/><circle cx="118" cy="40" r="2.6" fill="#e6b45c"/><circle cx="198" cy="20" r="2.6" fill="#e6b45c"/>
+          <path d="M150 78 q10 -12 24 -8 q14 4 22 -10" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-width="1.5"/>
+        </svg>
+        <p>关键节点各有一幅木刻风插画；深蓝夜色里，金线是均线，烛火是涨跌，暖金高光落在年份与事件上——像一块旧时代的行情牌，也像一格一格走过的胶片。</p>
+      </article>
+      <article class="craft-card reveal">
+        <span class="craft-no">Ⅲ</span>
+        <h3>声音<em>卡点音效</em></h3>
+        <svg class="craft-art" viewBox="0 0 220 96" aria-hidden="true">
+          <g fill="currentColor">
+            <rect x="20" y="44" width="4" height="8" rx="2" opacity=".45"/><rect x="34" y="36" width="4" height="24" rx="2" opacity=".55"/><rect x="48" y="26" width="4" height="44" rx="2" opacity=".7"/><rect x="62" y="14" width="4" height="68" rx="2" opacity=".9"/><rect x="76" y="30" width="4" height="36" rx="2" opacity=".65"/><rect x="90" y="40" width="4" height="16" rx="2" opacity=".5"/><rect x="104" y="20" width="4" height="56" rx="2" opacity=".85"/><rect x="118" y="34" width="4" height="28" rx="2" opacity=".6"/><rect x="132" y="42" width="4" height="12" rx="2" opacity=".45"/><rect x="146" y="24" width="4" height="48" rx="2" opacity=".8"/><rect x="160" y="36" width="4" height="24" rx="2" opacity=".55"/><rect x="174" y="44" width="4" height="8" rx="2" opacity=".4"/><rect x="188" y="32" width="4" height="32" rx="2" opacity=".65"/>
+          </g>
+          <path d="M20 48 H196" stroke="#e6b45c" stroke-width="1" stroke-dasharray="2 5" opacity=".7"/>
+          <circle cx="62" cy="8" r="2.4" fill="#e6b45c"/><circle cx="104" cy="14" r="2" fill="#e6b45c" opacity=".8"/><circle cx="146" cy="18" r="2" fill="#e6b45c" opacity=".8"/>
+        </svg>
+        <p>每一个年份都踩在节拍上：翻页、敲钟、炮火与礼炮被编进同一段节奏。戴上耳机，看数字与历史一起起落。</p>
+      </article>
+    </div>
+
+    <div class="facts reveal">
+      <dl class="facts-list">
+        <div><dt>片名</dt><dd>风雨百年：近代中国走势</dd></div>
+        <div><dt>片长</dt><dd>02 分 31 秒</dd></div>
+        <div><dt>跨度</dt><dd>1840 — 1949，共 110 年</dd></div>
+        <div><dt>内容</dt><dd>110 个历史节点 · 17 幅木刻风插画</dd></div>
+        <div><dt>画幅</dt><dd>16:9 横屏 · 9:16 竖屏</dd></div>
+        <div><dt>版本</dt><dd>音效版 · 内置字幕</dd></div>
+      </dl>
+      <div class="facts-notes">
+        <div class="fact-note">
+          <span class="fact-tag">史实依据</span>
+          <p>张海鹏「元宝形」轨迹说、《筑梦中国》、高教社《中国近代史》分期。</p>
+        </div>
+        <div class="fact-note is-warn">
+          <span class="fact-tag">声明</span>
+          <p>片中指数为叙事化演绎，非真实统计数据，请勿作为真实经济或投资数据引用。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-inner">
+    <div class="foot-brand">
+      <span class="brand-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+      <div>
+        <p class="foot-name">风雨百年 · 近代中国走势</p>
+        <p class="foot-line">一条曲线，一百一十年。1840 — 1949</p>
+      </div>
+    </div>
+    <p class="foot-copy">本页为《风雨百年》作品展示页 · 影片与插画版权归创作者所有</p>
+  </div>
+</footer>
+
+<!-- ============ LIGHTBOX ============ -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="画作大图" aria-hidden="true">
+  <div class="lb-backdrop" data-close></div>
+  <div class="lb-stage">
+    <figure class="lb-figure">
+      <div class="lb-media"><img id="lb-img" src="" alt=""></div>
+      <figcaption class="lb-cap">
+        <span class="lb-no" id="lb-no"></span>
+        <span class="lb-year" id="lb-year"></span>
+        <h3 id="lb-title"></h3>
+        <p id="lb-desc"></p>
+      </figcaption>
+    </figure>
+  </div>
+  <button class="lb-btn lb-close" id="lb-close" type="button" aria-label="关闭大图"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+  <button class="lb-btn lb-prev" id="lb-prev" type="button" aria-label="上一幅"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4l-8 8 8 8"/></svg></button>
+  <button class="lb-btn lb-next" id="lb-next" type="button" aria-label="下一幅"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4l8 8-8 8"/></svg></button>
+</div>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
