@@ -834,7 +834,7 @@ body.lb-lock { overflow: hidden; }
 }
 .reel::-webkit-scrollbar { display: none; }
 .reel.is-dragging { cursor: grabbing; scroll-snap-type: none; }
-.reel.is-dragging .plate-card { pointer-events: none; }
+.reel.is-dragging * { user-select: none; -webkit-user-select: none; }
 .reel:focus-visible { box-shadow: inset 0 0 0 1px var(--line-2); }
 .reel-track {
   display: flex;

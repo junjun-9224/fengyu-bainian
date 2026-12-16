@@ -318,13 +318,13 @@
       moved = 0;
       startX = e.clientX;
       startLeft = reel.scrollLeft;
-      reel.classList.add('is-dragging');
     });
     window.addEventListener('pointermove', function (e) {
       if (!dragging) return;
       var dx = e.clientX - startX;
       if (Math.abs(dx) > moved) moved = Math.abs(dx);
       if (moved > 6) {
+        if (!reel.classList.contains('is-dragging')) reel.classList.add('is-dragging');
         reel.scrollLeft = startLeft - dx;
         if (e.cancelable) e.preventDefault();
       }
