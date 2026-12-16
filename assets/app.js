@@ -251,6 +251,7 @@
       img.height = p.h;
       img.loading = 'lazy';
       img.decoding = 'async';
+      img.draggable = false;
       media.appendChild(img);
 
       var cap = document.createElement('span');
